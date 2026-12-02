@@ -6,7 +6,7 @@
 - MSSV: 2A202604071
 - Lớp: K5 - L3/L4 - Track 2
 - Repo bài nộp: https://github.com/tran85122-afk/K5-L3L4-Track2-DAY18-TranDucDuy-2A202604071-Data-Pipelines
-- Commit được nộp: 
+- Commit được nộp: 688d953 (code và log kiểm thử; cập nhật mã commit trong báo cáo ở commit cuối trên main)
 - Python, hệ điều hành và phiên bản dependency thực tế: Python 3.12.10, Windows 11 Home (10.0.26300), pytest 8.4.2 trong `.venv`
 
 ## 2. Tóm tắt cách làm
